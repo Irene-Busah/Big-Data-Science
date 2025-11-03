@@ -1,0 +1,127 @@
+No configs found; falling back on auto-configuration
+No configs specified for inline runner
+Creating temp directory C:\Users\STUDSENT\AppData\Local\Temp\mrjob-pagerank-ibusah.STUDSENT.20251103.002507.642816
+Running step 1 of 11...
+TRACE: Node=A, Neighbors=['B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K'], Total Contribution=0.045455, New Rank=0.052273
+TRACE: Node=B, Neighbors=['C'], Total Contribution=0.357576, New Rank=0.317576
+TRACE: Node=C, Neighbors=['B'], Total Contribution=0.100000, New Rank=0.098636
+TRACE: Node=D, Neighbors=['B', 'A'], Total Contribution=0.039394, New Rank=0.047121
+TRACE: Node=E, Neighbors=['B', 'D', 'F'], Total Contribution=0.372727, New Rank=0.330455
+TRACE: Node=F, Neighbors=['B', 'E'], Total Contribution=0.039394, New Rank=0.047121
+TRACE: Node=G, Neighbors=['B', 'E'], Total Contribution=0.009091, New Rank=0.021364
+TRACE: Node=H, Neighbors=['B', 'E'], Total Contribution=0.009091, New Rank=0.021364
+TRACE: Node=I, Neighbors=['B', 'E'], Total Contribution=0.009091, New Rank=0.021364
+TRACE: Node=J, Neighbors=['E'], Total Contribution=0.009091, New Rank=0.021364
+TRACE: Node=K, Neighbors=['E'], Total Contribution=0.009091, New Rank=0.021364
+Running step 2 of 11...
+TRACE: Node=A, Neighbors=['B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K'], Total Contribution=0.023561, New Rank=0.033663
+TRACE: Node=B, Neighbors=['C'], Total Contribution=0.293182, New Rank=0.262841
+TRACE: Node=C, Neighbors=['B'], Total Contribution=0.322803, New Rank=0.288019
+TRACE: Node=D, Neighbors=['B', 'A'], Total Contribution=0.115379, New Rank=0.111708
+TRACE: Node=E, Neighbors=['B', 'D', 'F'], Total Contribution=0.103561, New Rank=0.101663
+TRACE: Node=F, Neighbors=['B', 'E'], Total Contribution=0.115379, New Rank=0.111708
+TRACE: Node=G, Neighbors=['B', 'E'], Total Contribution=0.005227, New Rank=0.018080
+TRACE: Node=H, Neighbors=['B', 'E'], Total Contribution=0.005227, New Rank=0.018080
+TRACE: Node=I, Neighbors=['B', 'E'], Total Contribution=0.005227, New Rank=0.018080
+TRACE: Node=J, Neighbors=['E'], Total Contribution=0.005227, New Rank=0.018080
+TRACE: Node=K, Neighbors=['E'], Total Contribution=0.005227, New Rank=0.018080
+Running step 3 of 11...
+TRACE: Node=A, Neighbors=['B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K'], Total Contribution=0.055854, New Rank=0.061112
+TRACE: Node=B, Neighbors=['C'], Total Contribution=0.464101, New Rank=0.408122
+TRACE: Node=C, Neighbors=['B'], Total Contribution=0.266207, New Rank=0.239912
+TRACE: Node=D, Neighbors=['B', 'A'], Total Contribution=0.037254, New Rank=0.045302
+TRACE: Node=E, Neighbors=['B', 'D', 'F'], Total Contribution=0.122499, New Rank=0.117760
+TRACE: Node=F, Neighbors=['B', 'E'], Total Contribution=0.037254, New Rank=0.045302
+TRACE: Node=G, Neighbors=['B', 'E'], Total Contribution=0.003366, New Rank=0.016498
+TRACE: Node=H, Neighbors=['B', 'E'], Total Contribution=0.003366, New Rank=0.016498
+TRACE: Node=I, Neighbors=['B', 'E'], Total Contribution=0.003366, New Rank=0.016498
+TRACE: Node=J, Neighbors=['E'], Total Contribution=0.003366, New Rank=0.016498
+TRACE: Node=K, Neighbors=['E'], Total Contribution=0.003366, New Rank=0.016498
+Running step 4 of 11...
+TRACE: Node=A, Neighbors=['B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K'], Total Contribution=0.022651, New Rank=0.032890
+TRACE: Node=B, Neighbors=['C'], Total Contribution=0.355326, New Rank=0.315663
+TRACE: Node=C, Neighbors=['B'], Total Contribution=0.414233, New Rank=0.365734
+TRACE: Node=D, Neighbors=['B', 'A'], Total Contribution=0.045365, New Rank=0.052196
+TRACE: Node=E, Neighbors=['B', 'D', 'F'], Total Contribution=0.086504, New Rank=0.087165
+TRACE: Node=F, Neighbors=['B', 'E'], Total Contribution=0.045365, New Rank=0.052196
+TRACE: Node=G, Neighbors=['B', 'E'], Total Contribution=0.006111, New Rank=0.018831
+TRACE: Node=H, Neighbors=['B', 'E'], Total Contribution=0.006111, New Rank=0.018831
+TRACE: Node=I, Neighbors=['B', 'E'], Total Contribution=0.006111, New Rank=0.018831
+TRACE: Node=J, Neighbors=['E'], Total Contribution=0.006111, New Rank=0.018831
+TRACE: Node=K, Neighbors=['E'], Total Contribution=0.006111, New Rank=0.018831
+Running step 5 of 11...
+TRACE: Node=A, Neighbors=['B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K'], Total Contribution=0.026098, New Rank=0.035820
+TRACE: Node=B, Neighbors=['C'], Total Contribution=0.478521, New Rank=0.420379
+TRACE: Node=C, Neighbors=['B'], Total Contribution=0.318952, New Rank=0.284746
+TRACE: Node=D, Neighbors=['B', 'A'], Total Contribution=0.032344, New Rank=0.041129
+TRACE: Node=E, Neighbors=['B', 'D', 'F'], Total Contribution=0.095295, New Rank=0.094637
+TRACE: Node=F, Neighbors=['B', 'E'], Total Contribution=0.032344, New Rank=0.041129
+TRACE: Node=G, Neighbors=['B', 'E'], Total Contribution=0.003289, New Rank=0.016432
+TRACE: Node=H, Neighbors=['B', 'E'], Total Contribution=0.003289, New Rank=0.016432
+TRACE: Node=I, Neighbors=['B', 'E'], Total Contribution=0.003289, New Rank=0.016432
+TRACE: Node=J, Neighbors=['E'], Total Contribution=0.003289, New Rank=0.016432
+TRACE: Node=K, Neighbors=['E'], Total Contribution=0.003289, New Rank=0.016432
+Running step 6 of 11...
+TRACE: Node=A, Neighbors=['B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K'], Total Contribution=0.020564, New Rank=0.031116
+TRACE: Node=B, Neighbors=['C'], Total Contribution=0.385650, New Rank=0.341439
+TRACE: Node=C, Neighbors=['B'], Total Contribution=0.423961, New Rank=0.374004
+TRACE: Node=D, Neighbors=['B', 'A'], Total Contribution=0.035128, New Rank=0.043495
+TRACE: Node=E, Neighbors=['B', 'D', 'F'], Total Contribution=0.081658, New Rank=0.083046
+TRACE: Node=F, Neighbors=['B', 'E'], Total Contribution=0.035128, New Rank=0.043495
+TRACE: Node=G, Neighbors=['B', 'E'], Total Contribution=0.003582, New Rank=0.016681
+TRACE: Node=H, Neighbors=['B', 'E'], Total Contribution=0.003582, New Rank=0.016681
+TRACE: Node=I, Neighbors=['B', 'E'], Total Contribution=0.003582, New Rank=0.016681
+TRACE: Node=J, Neighbors=['E'], Total Contribution=0.003582, New Rank=0.016681
+TRACE: Node=K, Neighbors=['E'], Total Contribution=0.003582, New Rank=0.016681
+Running step 7 of 11...
+TRACE: Node=A, Neighbors=['B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K'], Total Contribution=0.021747, New Rank=0.032122
+TRACE: Node=B, Neighbors=['C'], Total Contribution=0.473314, New Rank=0.415953
+TRACE: Node=C, Neighbors=['B'], Total Contribution=0.344551, New Rank=0.306505
+TRACE: Node=D, Neighbors=['B', 'A'], Total Contribution=0.030794, New Rank=0.039811
+TRACE: Node=E, Neighbors=['B', 'D', 'F'], Total Contribution=0.083243, New Rank=0.084393
+TRACE: Node=F, Neighbors=['B', 'E'], Total Contribution=0.030794, New Rank=0.039811
+TRACE: Node=G, Neighbors=['B', 'E'], Total Contribution=0.003112, New Rank=0.016281
+TRACE: Node=H, Neighbors=['B', 'E'], Total Contribution=0.003112, New Rank=0.016281
+TRACE: Node=I, Neighbors=['B', 'E'], Total Contribution=0.003112, New Rank=0.016281
+TRACE: Node=J, Neighbors=['E'], Total Contribution=0.003112, New Rank=0.016281
+TRACE: Node=K, Neighbors=['E'], Total Contribution=0.003112, New Rank=0.016281
+Running step 8 of 11...
+TRACE: Node=A, Neighbors=['B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K'], Total Contribution=0.019905, New Rank=0.030556
+TRACE: Node=B, Neighbors=['C'], Total Contribution=0.402080, New Rank=0.355405
+TRACE: Node=C, Neighbors=['B'], Total Contribution=0.419165, New Rank=0.369927
+TRACE: Node=D, Neighbors=['B', 'A'], Total Contribution=0.031343, New Rank=0.040278
+TRACE: Node=E, Neighbors=['B', 'D', 'F'], Total Contribution=0.080102, New Rank=0.081723
+TRACE: Node=F, Neighbors=['B', 'E'], Total Contribution=0.031343, New Rank=0.040278
+TRACE: Node=G, Neighbors=['B', 'E'], Total Contribution=0.003212, New Rank=0.016367
+TRACE: Node=H, Neighbors=['B', 'E'], Total Contribution=0.003212, New Rank=0.016367
+TRACE: Node=I, Neighbors=['B', 'E'], Total Contribution=0.003212, New Rank=0.016367
+TRACE: Node=J, Neighbors=['E'], Total Contribution=0.003212, New Rank=0.016367
+TRACE: Node=K, Neighbors=['E'], Total Contribution=0.003212, New Rank=0.016367
+Running step 9 of 11...
+TRACE: Node=A, Neighbors=['B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K'], Total Contribution=0.020139, New Rank=0.030755
+TRACE: Node=B, Neighbors=['C'], Total Contribution=0.465051, New Rank=0.408930
+TRACE: Node=C, Neighbors=['B'], Total Contribution=0.358460, New Rank=0.318328
+TRACE: Node=D, Neighbors=['B', 'A'], Total Contribution=0.030297, New Rank=0.039388
+TRACE: Node=E, Neighbors=['B', 'D', 'F'], Total Contribution=0.080478, New Rank=0.082043
+TRACE: Node=F, Neighbors=['B', 'E'], Total Contribution=0.030297, New Rank=0.039388
+TRACE: Node=G, Neighbors=['B', 'E'], Total Contribution=0.003056, New Rank=0.016234
+TRACE: Node=H, Neighbors=['B', 'E'], Total Contribution=0.003056, New Rank=0.016234
+TRACE: Node=I, Neighbors=['B', 'E'], Total Contribution=0.003056, New Rank=0.016234
+TRACE: Node=J, Neighbors=['E'], Total Contribution=0.003056, New Rank=0.016234
+TRACE: Node=K, Neighbors=['E'], Total Contribution=0.003056, New Rank=0.016234
+Running step 10 of 11...
+TRACE: Node=A, Neighbors=['B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K'], Total Contribution=0.019694, New Rank=0.030376
+TRACE: Node=B, Neighbors=['C'], Total Contribution=0.412490, New Rank=0.364253
+TRACE: Node=C, Neighbors=['B'], Total Contribution=0.412005, New Rank=0.363841
+TRACE: Node=D, Neighbors=['B', 'A'], Total Contribution=0.030423, New Rank=0.039496
+TRACE: Node=E, Neighbors=['B', 'D', 'F'], Total Contribution=0.079587, New Rank=0.081286
+TRACE: Node=F, Neighbors=['B', 'E'], Total Contribution=0.030423, New Rank=0.039496
+TRACE: Node=G, Neighbors=['B', 'E'], Total Contribution=0.003075, New Rank=0.016250
+TRACE: Node=H, Neighbors=['B', 'E'], Total Contribution=0.003075, New Rank=0.016250
+TRACE: Node=I, Neighbors=['B', 'E'], Total Contribution=0.003075, New Rank=0.016250
+TRACE: Node=J, Neighbors=['E'], Total Contribution=0.003075, New Rank=0.016250
+TRACE: Node=K, Neighbors=['E'], Total Contribution=0.003075, New Rank=0.016250
+Running step 11 of 11...
+job output is in C:\Users\STUDSENT\AppData\Local\Temp\mrjob-pagerank-ibusah.STUDSENT.20251103.002507.642816\output
+Streaming final output from C:\Users\STUDSENT\AppData\Local\Temp\mrjob-pagerank-ibusah.STUDSENT.20251103.002507.642816\output...
+Removing temp directory C:\Users\STUDSENT\AppData\Local\Temp\mrjob-pagerank-ibusah.STUDSENT.20251103.002507.642816...
